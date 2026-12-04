@@ -2,9 +2,9 @@
 class DbBackup < Formula
   desc "Backs up Postgres, MariaDB, MongoDB and SQLite databases with a daily, weekly and monthly rotation, dumping the server engines inside their Docker containers, and verifies and restores the backups."
   homepage "https://github.com/jmerhar/scripts"
-  url "https://github.com/jmerhar/scripts/releases/download/db-backup-v1.1.0/scripts-db-backup-v1.1.0.tar.gz"
-  sha256 "9ed08ed0a8c46271361d414978f0524dd4790ae78e3ce98eefb2c732028e7939"
-  version "1.1.0"
+  url "https://github.com/jmerhar/scripts/releases/download/db-backup-v1.1.1/scripts-db-backup-v1.1.1.tar.gz"
+  sha256 "b324c6ef44206fef8e428414945c7efa9f3be4df1ab110515dcd091d0fd9e52e"
+  version "1.1.1"
   license "MIT"
   depends_on "bash"
   def install
