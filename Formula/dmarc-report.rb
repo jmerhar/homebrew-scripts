@@ -3,7 +3,7 @@ class DmarcReport < Formula
   desc "Aggregates a folder of DMARC RUA reports (.xml.gz/.zip) into one overall report, tracking policy changes over time and flagging unenforced domains, unaligned senders, DNS/DKIM errors, and spoofing (grouped into subnets with per-range country lookup, or totalled by country)."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/dmarc-report-v1.3.1/scripts-dmarc-report-v1.3.1.tar.gz"
-  sha256 "042028abf23b5c18ec857b2a762f0974ea9a603dcb922c819341a79272f2b24c"
+  sha256 "c147f3a768b818d168641fa34fb4097b1e9fdc28ca41fcab7560151f6b20fff1"
   version "1.3.1"
   license "MIT"
   depends_on "bash"

@@ -3,7 +3,7 @@ class SubtitleSync < Formula
   desc "Resynchronizes drifting subtitles to a video's speech using a Whisper transcript as reference and alass for segment-aware alignment (handles ad-break, global-offset, and speed drift). Requires the external tools 'alass' and 'whisper-ctranslate2' on PATH."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/subtitle-sync-v2.1.0/scripts-subtitle-sync-v2.1.0.tar.gz"
-  sha256 "44415314d66b10bfc60430df94e38547668bc4105f69ed40df116dfaca50512b"
+  sha256 "0e52619322cc91a4bfd71fcef5202ed0ebccf22a0a5ac16419f0bdf3ce95fbb5"
   version "2.1.0"
   license "MIT"
   depends_on "bash"

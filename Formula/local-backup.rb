@@ -3,7 +3,7 @@ class LocalBackup < Formula
   desc "A generic script to create and automatically prune rsync-based system backups."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/local-backup-v1.5.0/scripts-local-backup-v1.5.0.tar.gz"
-  sha256 "95f769c1c52fc8641e59a4dadaa558a2302c16176e58ef3be7f8ed58a987c36f"
+  sha256 "f8db43733979d171eba6efb649f94df522a765c6f36381a9d79fb5c795722612"
   version "1.5.0"
   license "MIT"
   depends_on "bash"

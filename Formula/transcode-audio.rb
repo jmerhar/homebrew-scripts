@@ -3,7 +3,7 @@ class TranscodeAudio < Formula
   desc "Re-encodes the audio of Matroska files to a codec the playback chain can decode (AC-3 by default, for a receiver that cannot take Dolby Digital Plus), in one ffmpeg pass that copies the video, subtitles and chapters and keeps every audio track with its language and flags."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/transcode-audio-v2.1.1/scripts-transcode-audio-v2.1.1.tar.gz"
-  sha256 "b6747c992361ae18f766941b3b712cdd5dc55544f56c553328ed1d11e42eca23"
+  sha256 "4d9b3e72967b1de8e26df7339e66fa41ef0946a4a1f45285f71d91426d3cc1a1"
   version "2.1.1"
   license "MIT"
   depends_on "bash"

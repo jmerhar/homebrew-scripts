@@ -3,7 +3,7 @@ class PhotoBackup < Formula
   desc "A robust script for backing up photo collections from multiple sources to a remote server using rsync."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/photo-backup-v2.3.0/scripts-photo-backup-v2.3.0.tar.gz"
-  sha256 "fd6b3fe3b5267265e099871b856709908dd0c552dfbc762578e22a3940a2ce1f"
+  sha256 "1af72c8c028261ca84d841ee050e0daba8f223e92079999765e10da277f0365d"
   version "2.3.0"
   license "MIT"
   depends_on "rsync"

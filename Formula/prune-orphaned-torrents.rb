@@ -3,7 +3,7 @@ class PruneOrphanedTorrents < Formula
   desc "Finds orphaned media files left by *arr hard-linking and interactively removes the corresponding torrents from Deluge."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/prune-orphaned-torrents-v1.4.1/scripts-prune-orphaned-torrents-v1.4.1.tar.gz"
-  sha256 "9175e3e34ee2d7726977097c3859f651708e0775e882a522c5e77baa84d59d65"
+  sha256 "a35c717a9cb04dc7da6c367136302cecc0860f7259b618cf5780b484e8997724"
   version "1.4.1"
   license "MIT"
   depends_on "bash"

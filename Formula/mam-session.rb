@@ -3,7 +3,7 @@ class MamSession < Formula
   desc "Points a MyAnonamouse dynamic-seedbox session at the machine's current address when it changes, calling the tracker sparingly, keeping the session out of the process list, and turning each refusal into the tracker setting that has to change."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/mam-session-v1.1.1/scripts-mam-session-v1.1.1.tar.gz"
-  sha256 "385342b3ecd3567736890fa0717aae3e16b4b5f57002874e1183615bc02e2860"
+  sha256 "a39769096ea4a0c5caf89688ae47086f1dc1d114c979ecba7557670a2655fe68"
   version "1.1.1"
   license "MIT"
   depends_on "bash"

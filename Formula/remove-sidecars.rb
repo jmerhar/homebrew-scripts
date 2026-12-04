@@ -3,7 +3,7 @@ class RemoveSidecars < Formula
   desc "A script to find and delete \"sidecar\" files when a corresponding RAW photo file exists."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/remove-sidecars-v2.1.1/scripts-remove-sidecars-v2.1.1.tar.gz"
-  sha256 "f3c04e0c4dd721dfb609e153c14ba27f8ade7202720097c198ae219b7f8b4617"
+  sha256 "fb0b3cf038ffdcd72f58b9addd81fdf4a516cb1805180cc83d5f8c896cb40f65"
   version "2.1.1"
   license "MIT"
   depends_on "bash"

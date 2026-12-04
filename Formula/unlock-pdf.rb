@@ -3,7 +3,7 @@ class UnlockPdf < Formula
   desc "Decrypts a password-protected PDF file using the 'qpdf' command-line tool."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/unlock-pdf-v2.2.0/scripts-unlock-pdf-v2.2.0.tar.gz"
-  sha256 "8735b267bec8653a3808914a99210c5fc8a929378bc469ed2c7bdfda275d1b88"
+  sha256 "88422afafa98a27ec37cd756d3ec790f1bbbe517bc423d5e86612ef10ecd24b3"
   version "2.2.0"
   license "MIT"
   depends_on "qpdf"

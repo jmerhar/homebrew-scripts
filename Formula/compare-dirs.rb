@@ -3,7 +3,7 @@ class CompareDirs < Formula
   desc "Recursively compares two directories and reports differences in existence, size, timestamps, and checksums."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/compare-dirs-v1.3.1/scripts-compare-dirs-v1.3.1.tar.gz"
-  sha256 "105578f5a0c281f4fd9b0a4b8d353e490c15f42766d7d06b2007201555feb277"
+  sha256 "245da72b6b7b1c2ac69db517c2577f42126f2bcda32eb0674c4df5a186752aff"
   version "1.3.1"
   license "MIT"
   depends_on "bash"

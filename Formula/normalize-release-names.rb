@@ -3,7 +3,7 @@ class NormalizeReleaseNames < Formula
   desc "Brings episode filenames to one spelling — dots for separators, lower case, and the season and episode as S01E02 — so that sidecar pairing, library linking and episode parsers all match the same names. Renames subtitles alongside their video and refuses a rename whose destination is taken."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/normalize-release-names-v2.1.1/scripts-normalize-release-names-v2.1.1.tar.gz"
-  sha256 "6638ffe76ef86bce0791b8b0c6df493a4e73196dd52767e70c9aee1f6f413d7c"
+  sha256 "625be4144c4a6756e5ed7fb092ccea70b2600a8dd881874f9c27eaf25c71b0d5"
   version "2.1.1"
   license "MIT"
   depends_on "bash"

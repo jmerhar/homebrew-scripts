@@ -3,7 +3,7 @@ class MemoryPressureAlert < Formula
   desc "Warns while a Mac is filling up — swap growing and memory use climbing — rather than once it has already stalled, and names the heaviest applications by resident plus compressed memory."
   homepage "https://github.com/jmerhar/scripts"
   url "https://github.com/jmerhar/scripts/releases/download/memory-pressure-alert-v2.2.1/scripts-memory-pressure-alert-v2.2.1.tar.gz"
-  sha256 "b7f9879207b9b5a16abfd68e1526df7cf52f47402d9abc56a49810779b1018f2"
+  sha256 "71f253d5b4b6a04125cb53ffcdcd5e0e654502d999f1ad5faa4a701fb2001a90"
   version "2.2.1"
   license "MIT"
   def install
